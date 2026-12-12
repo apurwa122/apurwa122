@@ -17,8 +17,6 @@
 - 🎓 B.Tech in Electronics and Communication Engineering @ **Birla Institute of Technology, Mesra** (2023 – 2027)
 - 💼 Software Developer Intern @ **Deloitte** (Jul – Aug 2025) and **Steel Authority of India Limited (SAIL)** (May – Jun 2025)
 - 🧠 Interested in **full-stack development, RAG and LLM applications, cloud, and system design**
-- 🏆 **LeetCode Knight** (top 4% globally) with a peak contest rating of **1937**
-- 🥇 Finalist and semifinalist in **2 national-level hackathons**
 - 📫 Reach me at **a.purwa220@gmail.com**
 
 ---
